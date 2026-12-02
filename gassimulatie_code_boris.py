@@ -10,7 +10,7 @@ import numpy as np
 from gas_visualizer import GasVisualizer
 
 # Initial positions and velocities for three particles.
-steps_per_frame = 100!
+steps_per_frame = 10
 box_size = 100
 radius = 1
 mass = 1
@@ -133,8 +133,6 @@ def update_simulation():
     #printing kinetic energy
     print(total_kinetic_energy, end = '\r',  flush = True)
     #ik print kinetische energie nog niet omdat dit de code best wat trager maakt
-
-#commentje om te testen
 
 
 visualizer.run(r, update_simulation,filled = filled)
