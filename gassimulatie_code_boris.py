@@ -10,7 +10,7 @@ import numpy as np
 from gas_visualizer import GasVisualizer
 
 # Initial positions and velocities for three particles.
-steps_per_frame = 5
+steps_per_frame = 100!
 box_size = 100
 radius = 1
 mass = 1
