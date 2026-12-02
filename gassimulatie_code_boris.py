@@ -134,7 +134,7 @@ def update_simulation():
     print(total_kinetic_energy, end = '\r',  flush = True)
     #ik print kinetische energie nog niet omdat dit de code best wat trager maakt
 
-
+#commentje om te testen
 
 
 visualizer.run(r, update_simulation,filled = filled)
